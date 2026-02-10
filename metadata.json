@@ -1,0 +1,8 @@
+
+{
+  "name": "Clearwater Lodge",
+  "description": "A Delta Junction landmark for 70 years. Experience classic American dining, family-style comfort, and the warm hospitality of the Alaskan wilderness.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
